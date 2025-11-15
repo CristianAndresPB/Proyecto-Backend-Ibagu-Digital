@@ -1,0 +1,160 @@
+{
+  "info": {
+    "name": "Ibagu\u00e9 Digital - Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Register",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Chris\", \"email\": \"chris@mail.com\", \"password\": \"1234\"}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/users/register",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "api",
+            "users",
+            "register"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\": \"chris@mail.com\", \"password\": \"1234\"}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/users/login",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "api",
+            "users",
+            "login"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Surveys",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/api/surveys",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "api",
+            "surveys"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Create Survey (protected)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer <token>"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"question\": \"\\u00bfCu\\u00e1nto usas redes sociales al d\\u00eda?\", \"options\": [\"1 hora\", \"2 horas\", \"3 horas o m\\u00e1s\"]}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/surveys",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "api",
+            "surveys"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Save Response (protected)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer <token>"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"surveyId\": \"<surveyId>\", \"answer\": \"2 horas\"}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/responses",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "api",
+            "responses"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Results (protected)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer <token>"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/results",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "api",
+            "results"
+          ]
+        }
+      }
+    }
+  ]
+}

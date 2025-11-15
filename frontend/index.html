@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ibagué Digital - Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Ibagué Digital</h1>
+    <p>Demo simple de frontend que consume la API</p>
+  </header>
+  <main>
+    <section id="auth">
+      <h2>Registro / Login</h2>
+      <div>
+        <input id="name" placeholder="Nombre">
+        <input id="email" placeholder="Correo">
+        <input id="password" type="password" placeholder="Contraseña">
+        <button id="register">Registrar</button>
+        <button id="login">Iniciar sesión</button>
+      </div>
+      <p id="tokenArea"></p>
+    </section>
+
+    <section id="surveySection">
+      <h2>Crear encuesta (protegido)</h2>
+      <input id="question" placeholder="Pregunta">
+      <input id="options" placeholder="Opciones separadas por coma">
+      <button id="createSurvey">Crear encuesta</button>
+      <div id="surveysList"></div>
+    </section>
+
+    <section id="respondSection">
+      <h2>Responder encuesta</h2>
+      <div id="respondArea"></div>
+    </section>
+
+    <section id="resultsSection">
+      <h2>Resultados</h2>
+      <div id="resultsArea"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
